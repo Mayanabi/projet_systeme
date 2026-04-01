@@ -1,0 +1,1 @@
+main(){lignelignetCONSTspaceherospace=space"hello";lignetINTspaceaspace=space9;ligneprintf("bilaida");ligne}

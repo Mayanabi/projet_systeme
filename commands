@@ -1,0 +1,4 @@
+
+yacc -d syntax.y
+flex lexical.l
+gcc -o compiler y.tab.c lex.yy.c tabl_symb.c
